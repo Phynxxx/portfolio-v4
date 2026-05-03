@@ -21,6 +21,10 @@ export function Explorations() {
       return;
     }
 
+    if (!window.matchMedia("(min-width: 768px)").matches) {
+      return;
+    }
+
     const context = gsap.context(() => {
       ScrollTrigger.create({
         trigger: section,
@@ -54,12 +58,12 @@ export function Explorations() {
 
   return (
     <section
-      className="relative min-h-[300vh] overflow-hidden bg-bg"
+      className="relative overflow-hidden bg-bg py-20 md:min-h-[300vh] md:py-0"
       id="explorations"
       ref={sectionRef}
     >
       <div
-        className="relative z-10 flex h-screen items-center justify-center px-6 text-center"
+        className="relative z-10 flex items-center justify-center px-6 pb-12 text-center md:h-screen md:pb-0"
         ref={contentRef}
       >
         <div className="max-w-2xl">
@@ -91,21 +95,21 @@ export function Explorations() {
         </div>
       </div>
 
-      <div className="absolute inset-0 z-20 flex justify-center px-6 py-24">
+      <div className="relative z-20 mx-auto flex max-w-sm justify-center px-6 pb-4 md:absolute md:inset-0 md:max-w-none md:py-24">
         <div
-          className="grid w-full max-w-[1400px] grid-cols-2 gap-12 md:gap-40"
+          className="grid w-full grid-cols-1 gap-6 md:max-w-[1400px] md:grid-cols-2 md:gap-40"
           ref={cardsRef}
         >
           {explorationCards.map((card, index) => (
             <div
-              className={`min-h-[300px] w-full max-w-[330px] rounded-[2rem] border border-stroke bg-surface/80 p-4 shadow-2xl shadow-black/30 backdrop-blur sm:aspect-square sm:p-5 ${
+              className={`min-h-[300px] w-full max-w-[330px] rounded-4xl border border-stroke bg-surface/80 p-4 shadow-2xl shadow-black/30 backdrop-blur sm:p-5 md:aspect-square ${
                 index % 2 === 0
-                  ? "justify-self-start rotate-[-4deg]"
-                  : "mt-32 justify-self-end rotate-[4deg]"
+                  ? "justify-self-center md:justify-self-start md:rotate-[-4deg]"
+                  : "justify-self-center md:mt-32 md:justify-self-end md:rotate-[4deg]"
               }`}
               key={card.title}
             >
-              <div className="flex h-full min-h-[268px] flex-col justify-between overflow-hidden rounded-[1.5rem] border border-white/10 bg-bg p-5">
+              <div className="flex h-full min-h-[268px] flex-col justify-between overflow-hidden rounded-3xl border border-white/10 bg-bg p-5">
                 <ExplorationVisual variant={card.variant} />
                 <div>
                   <p className="text-xs uppercase tracking-[0.25em] text-muted">
