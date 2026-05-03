@@ -1,3 +1,128 @@
+# portfolio-v4
+
+A clean, modern personal portfolio built with Next.js (App Router) and TypeScript. Shows projects, skills, and contact details with a minimal design and fast performance.
+
+---
+
+## Table of contents
+- [Features](#features)
+- [Tech stack](#tech-stack)
+- [Project structure](#project-structure)
+- [Getting started](#getting-started)
+  - [Prerequisites](#prerequisites)
+  - [Install](#install)
+  - [Local development](#local-development)
+  - [Build & production](#build--production)
+- [Deployment](#deployment)
+- [Contributing](#contributing)
+- [License](#license)
+- [Contact](#contact)
+
+---
+
+## Features
+- Next.js App Router (server + client components)
+- TypeScript
+- Responsive UI components (Hero, Projects, Skills, Contact, etc.)
+- Simple data-driven content in `lib/portfolio-data.ts`
+- Static assets served from `public/`
+
+## Tech stack
+- Next.js (App Router)
+- React + TypeScript
+- PostCSS (project includes `postcss.config.mjs`) and global CSS in `app/globals.css`
+
+## Project structure
+- `app/` — Next.js app routes and pages (`layout.tsx`, `page.tsx`)
+- `components/` — Reusable React components (Navbar, Hero, Projects, ContactFooter, etc.)
+- `lib/` — App logic and data (`portfolio-data.ts`)
+- `public/` — Static assets
+- Configs: `next.config.ts`, `tsconfig.json`, `eslint.config.mjs`, `postcss.config.mjs`, `package.json`
+
+## Getting started
+
+### Prerequisites
+- Node.js 18+ (or the version required by the Next.js setup)
+- npm, yarn, or pnpm
+
+### Install
+Install dependencies:
+
+```bash
+npm install
+# or
+yarn
+# or
+pnpm install
+```
+
+### Local development
+Run the development server:
+
+```bash
+npm run dev
+# or
+yarn dev
+# or
+pnpm dev
+```
+
+Open http://localhost:3000 to view the site.
+
+### Build & production
+Build the app:
+
+```bash
+npm run build
+# or
+yarn build
+# or
+pnpm build
+```
+
+Start the production server:
+
+```bash
+npm start
+# or
+yarn start
+# or
+pnpm start
+```
+
+Common scripts (if present in `package.json`):
+- `dev` — start dev server (`next dev`)
+- `build` — production build (`next build`)
+- `start` — run built app (`next start`)
+- `lint` — run ESLint
+
+## Deployment
+Recommended: Vercel — automatic support for Next.js projects.
+
+- Connect the repository and set the framework preset to Next.js (App Router).
+- Add environment variables in the hosting dashboard if your site requires any.
+
+Other options: Netlify, Render, or self-hosting on a VPS/container.
+
+## Contributing
+Contributions are welcome. Typical workflow:
+
+1. Fork the repo
+2. Create a branch: `git checkout -b feat/your-feature`
+3. Make changes, run linters/tests
+4. Open a pull request with a clear description of your changes
+
+Please follow the existing component and styling patterns.
+
+## License
+This project is available under the MIT License. Update or change the license in the repo root as needed.
+
+## Contact
+If you want to get in touch or report an issue, open an issue in the repository or contact the maintainer listed in the GitHub profile.
+
+---
+
+Generated and added to the repository by an assistant.
 This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
 
 ## Getting Started
